@@ -2,16 +2,16 @@
 
 LogLens is a python script that counts the records in a CSV log file. You can count each record in the file or just the records at a specific log level: `INFO`, `WARN`, or `ERROR`.
 
-LogLens runs on your own computer. It only reads your uploaded CSV file. It does not modify the file, it only counts the record.
+LogLens runs on your own computer. It only reads your CSV file. It does not modify the file, it only counts the record.
 
 ## Contents
 
 - [Who can use](#who-can-use)
 - [Requirements](#requirements)
-- [How to Start](#How-to-Start)
+- [How to Start](#how-to-start)
 - [Options](#options)
-- [Input file format](#Help)
-- [Help](#if-something-goes-wrong)
+- [Input file format](#input-file-format)
+- [Help](#help)
 - [Reporting a problem](#reporting-a-problem)
 
 ## Who can use
