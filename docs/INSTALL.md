@@ -1,6 +1,6 @@
 # Installing and Using LogLens
 
-These instructions explain how to set up LogLens and count records in a CSV log file.
+These instruction explain how to set up LogLens and count records in a CSV log file.
 These instructions are intended for new LogLens users who are familiar with basic CSV files and terminal commands.
 
 ## Prerequisites
@@ -21,7 +21,7 @@ The commands in this guide use `python`. Depending on your system, you man need 
 ## 2. Locate the repository root
 
 Open a terminal and navigate to the repository root, which is the directory containing `loglens.py`.
-Run all commands in this guide from the repository root.
+Run all commands in this guide from this repository root.
 
 ## 3. Run LogLens with the sample file
 
@@ -61,7 +61,7 @@ Your CSV file must contain the following column headers:
 - `level`
 - `message`
 
-Use the exact column names shown above.
+Use exact column names shown above.
 
 ### Run LogLens
 
@@ -84,7 +84,7 @@ LogLens reads the CSV file locally without modifying or uploading it. It counts 
 | `CSV must contain timestamp, level, and message columns` | Check that the CSV contains all three required column headers with the exact names. |
 | `Cannot read file` | Check that you have permission to read the specified file. |
 
-To view the available command-line arguments, run:
+To view available command-line arguments, run:
 
 ```bash
 python loglens.py --help
@@ -94,6 +94,6 @@ python loglens.py --help
 
 If the problem can't be fixed, open an issue in the GitHub repository. Describe the problem, the command used, and the error message, removing any sensitive information.
 
-**Do not post private or sensitive log data publicly.** If an example is needed, provide a sanitized, minimal example.
+**Do not post private or sensitive log data publicly.** If an example is needed, keep it simple stripping all sensitive data.
 
 For an overview of LogLens, see the [project README](../README.md).
